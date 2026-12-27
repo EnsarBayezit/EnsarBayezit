@@ -30,10 +30,3 @@
 |---------|-------------|--------------|
 | [Mission-Control-Event-Recorder](https://github.com/EnsarBayezit/Mission-Control-Event-Recorder) | A high-performance, modern Ground Control Station and telemetry analysis platform built for autonomous vehicles. | Processing |
 
-## 📊 GitHub Stats
-<p align="center">
-  <img height="170" src="https://github-readme-stats.shion.dev/api?username=EnsarBayezit&theme=dark&hide_border=true" />
-  <img height="170" src="https://github-readme-stats.shion.dev/api/top-langs/?username=EnsarBayezit&theme=dark&hide_border=true&layout=compact" />
-</p>
-<p align="center">
-  <img src="https://streak-stats.demolab.com/?user=EnsarBayezit&theme=dark&hide_border=true"
