@@ -29,4 +29,5 @@
 | Project | Description | Technologies |
 |---------|-------------|--------------|
 | [Mission-Control-Event-Recorder](https://github.com/EnsarBayezit/Mission-Control-Event-Recorder) | A high-performance, modern Ground Control Station and telemetry analysis platform built for autonomous vehicles. | Processing |
+| [Dynamic-Island-Pro](https://github.com/EnsarBayezit/Dynamic-Island-Pro) |A lightweight and customizable Dynamic Island desktop application for Windows, featuring live themes, media controls, lyrics, system monitors, and a focus timer. | C#, .NET 10, WPF, Win32 API |
 
