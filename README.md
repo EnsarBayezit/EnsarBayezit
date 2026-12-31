@@ -39,3 +39,6 @@
   <a href="https://github.com/EnsarBayezit/Dynamic-Island-Pro"><img src="assets/island.svg" width="100%" alt="Dynamic Island Pro: Windows desktop app built with C#, .NET 10, WPF and Win32 API"></a>
 </p>
 
+<p align="center">
+  <a href="https://github.com/EnsarBayezit/Music-Visualizer"><img src="assets/visualizer.svg" width="100%" alt="Music Visualizer: desktop and phone music player with a live visualizer and synced lyrics, built with Python and FastAPI"></a>
+</p>
