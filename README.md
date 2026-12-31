@@ -7,7 +7,7 @@
 <a href="https://www.linkedin.com/in/ensar-bayezit/"><img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge" alt="LinkedIn"></a>
 <a href="mailto:ensarbayezit33@gmail.com"><img src="https://img.shields.io/badge/Gmail-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail"></a>
 
-**Focused on continuous self-improvement and clean code.**<br>
+** I'm a developer focused on continuous self-improvement and writing clean code.**<br>
 
 
 </div>
