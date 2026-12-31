@@ -14,13 +14,9 @@ Focused on continuous self-improvement and clean code.
 
 ## 🧑‍💻 About me
 
-```java
-class Ensar extends ComputerEngineer {
-    String[] workingOn = {"Embedded Systems", "Artificial Intelligence"};
-    String[] learning  = {"Algorithms", "Data Analysis"};
-    String[] builds    = {"Frontend", "Backend", "APIs"};
-}
-```
+<p align="center">
+  <img src="assets/about.svg" width="100%" alt="Working on embedded systems and AI, learning algorithms and data analysis, building frontend, backend and APIs">
+</p>
 
 <img src="assets/divider.svg" width="100%" alt="">
 
@@ -35,18 +31,7 @@ class Ensar extends ComputerEngineer {
 ## 🧰 Toolbox
 
 <p align="center">
-  <img src="https://img.shields.io/badge/Java-ED8B00?logo=openjdk&logoColor=white&style=for-the-badge" alt="Java">
-  <img src="https://img.shields.io/badge/Python-3670A0?logo=python&logoColor=white&style=for-the-badge" alt="Python">
-  <img src="https://img.shields.io/badge/C-555555?logo=c&logoColor=white&style=for-the-badge" alt="C">
-  <img src="https://img.shields.io/badge/C%23-239120?style=for-the-badge" alt="C#">
-  <img src="https://img.shields.io/badge/MATLAB-0076A8?style=for-the-badge" alt="MATLAB">
-  <img src="https://img.shields.io/badge/HTML5-E34F26?logo=html5&logoColor=white&style=for-the-badge" alt="HTML">
-  <img src="https://img.shields.io/badge/CSS-663399?logo=css&logoColor=white&style=for-the-badge" alt="CSS">
-  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black&style=for-the-badge" alt="JavaScript">
-  <img src="https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge" alt="SQL Server">
-  <img src="https://img.shields.io/badge/T--SQL-4479A1?style=for-the-badge" alt="T-SQL">
-  <img src="https://img.shields.io/badge/Embedded_Systems-00599C?style=for-the-badge" alt="Embedded">
-  <img src="https://img.shields.io/badge/APIs-6E40C9?style=for-the-badge" alt="APIs">
+  <img src="assets/toolbox.svg" width="100%" alt="Java, Python, C, C#, MATLAB, SQL Server, T-SQL, HTML, CSS, JavaScript">
 </p>
 
 <img src="assets/divider.svg" width="100%" alt="">
