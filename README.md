@@ -12,13 +12,6 @@
 
 </div>
 
-## 🧑‍💻 About me
-
-<p align="center">
-  <img src="assets/about.svg" width="100%" alt="Working on embedded systems and AI, learning algorithms and data analysis, building frontend, backend and APIs">
-</p>
-
-<img src="assets/divider.svg" width="100%" alt="">
 
 ## 🎓 Coursework
 
