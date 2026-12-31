@@ -38,11 +38,11 @@ Focused on continuous self-improvement and clean code.
 
 ## 🚀 Featured projects
 
-### 🛰️ [Mission Control Event Recorder](https://github.com/EnsarBayezit/Mission-Control-Event-Recorder)
-Ground Control Station and telemetry analysis platform for autonomous vehicles.<br>
-`Processing`
+<p align="center">
+  <a href="https://github.com/EnsarBayezit/Mission-Control-Event-Recorder"><img src="assets/mission.svg" width="100%" alt="Mission Control Event Recorder: ground control station and telemetry analysis, built with Processing"></a>
+</p>
 
-### 🏝️ [Dynamic Island Pro](https://github.com/EnsarBayezit/Dynamic-Island-Pro)
-A lightweight, customizable Dynamic Island for Windows with live themes, media controls, lyrics, system monitors and a focus timer.<br>
-`C#` `.NET 10` `WPF` `Win32 API`
+<p align="center">
+  <a href="https://github.com/EnsarBayezit/Dynamic-Island-Pro"><img src="assets/island.svg" width="100%" alt="Dynamic Island Pro: Windows desktop app built with C#, .NET 10, WPF and Win32 API"></a>
+</p>
 
