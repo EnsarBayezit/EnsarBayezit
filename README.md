@@ -32,13 +32,7 @@
 ## 🚀 Featured projects
 
 <p align="center">
-  <a href="https://github.com/EnsarBayezit/Mission-Control-Event-Recorder"><img src="assets/mission.svg" width="100%" alt="Mission Control Event Recorder: ground control station and telemetry analysis, built with Processing"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/EnsarBayezit/Dynamic-Island-Pro"><img src="assets/island.svg" width="100%" alt="Dynamic Island Pro: Windows desktop app built with C#, .NET 10, WPF and Win32 API"></a>
-</p>
-
-<p align="center">
-  <a href="https://github.com/EnsarBayezit/Music-Visualizer"><img src="assets/visualizer.svg" width="100%" alt="Music Visualizer: desktop and phone music player with a live visualizer and synced lyrics, built with Python and FastAPI"></a>
+  <a href="https://github.com/EnsarBayezit/Mission-Control-Event-Recorder"><img src="assets/mission.svg" width="49%" alt="Mission Control Event Recorder"></a>
+  <a href="https://github.com/EnsarBayezit/Dynamic-Island-Pro"><img src="assets/island.svg" width="49%" alt="Dynamic Island Pro"></a>
+  <a href="https://github.com/EnsarBayezit/Music-Visualizer"><img src="assets/visualizer.svg" width="49%" alt="Music Visualizer"></a>
 </p>
