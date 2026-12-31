@@ -13,7 +13,7 @@
 </div>
 
 
-## 🎓 Coursework
+## 🎓 what I have learned
 
 <p align="center">
   <img src="assets/courses.svg" width="100%" alt="Courses: Algorithms and Programming, Data Structures, OOP, R&amp;D, Computer Organization and Architecture, Microprocessors, Image Processing, AI, Database Systems">
