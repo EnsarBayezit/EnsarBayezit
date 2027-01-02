@@ -29,7 +29,7 @@
 
 <img src="assets/divider.svg" width="100%" alt="">
 
-## 🚀 Featured projects
+## 🚀Projects
 
 <p align="center">
   <a href="https://github.com/EnsarBayezit/Mission-Control-Event-Recorder"><img src="assets/mission.svg" width="49%" alt="Mission Control Event Recorder"></a>
