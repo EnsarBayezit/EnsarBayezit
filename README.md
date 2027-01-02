@@ -12,8 +12,6 @@
 
 </div>
 
-## 🧰 programming languages
-
 <p align="center">
   <img src="assets/toolbox (1).svg" width="100%" alt="Java, Python, C, C#, MATLAB, SQL Server, T-SQL, HTML, CSS, JavaScript">
 </p>
