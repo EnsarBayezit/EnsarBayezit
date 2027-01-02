@@ -35,5 +35,5 @@
   <a href="https://github.com/EnsarBayezit/Mission-Control-Event-Recorder"><img src="assets/mission.svg" width="49%" alt="Mission Control Event Recorder"></a>
   <a href="https://github.com/EnsarBayezit/Dynamic-Island-Pro"><img src="assets/island.svg" width="49%" alt="Dynamic Island Pro"></a>
   <a href="https://github.com/EnsarBayezit/Music-Visualizer"><img src="assets/visualizer.svg" width="49%" alt="Music Visualizer"></a>
- <a href="https://github.com/EnsarBayezit/Sesli-Asistan-Esp32"><img src="assets/asistan.svg" width="49%" alt="Sesli Asistan ESP32"></a>  
+ <a href="https://github.com/EnsarBayezit/Sesli-Asistan-Esp32"><img src="assets/asistan.svg" width="49%" alt="Sesli Asistan ESP32"></a>
 </p>
