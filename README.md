@@ -12,23 +12,6 @@
 
 </div>
 
-
-## 🎓 what I have learned
- 
-<p align="center">
-  <img src="assets/courses.svg" width="96%" alt="Courses: Algorithms and Programming, Data Structures, OOP, Ar-Ge, Computer Organization and Architecture, Microprocessors, Image Processing, AI, Database Systems">
-</p>
- 
-<img src="assets/divider.svg" width="96%" alt="">
-
-## 🧰 programming languages
-
-<p align="center">
-  <img src="assets/toolbox.svg" width="100%" alt="Java, Python, C, C#, MATLAB, SQL Server, T-SQL, HTML, CSS, JavaScript">
-</p>
-
-<img src="assets/divider.svg" width="100%" alt="">
-
 ## 🚀Projects
 
 <p align="center">
